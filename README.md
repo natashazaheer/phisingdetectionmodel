@@ -32,7 +32,7 @@ Phishing attacks trick users into believing fake websites are legitimate, leadin
 |----------------------|----------|-----------|--------|--------------------------------|
 | Naive Bayes          | 88.8%    | 82.1%     | 95.1%  | High recall, more false positives |
 | Logistic Regression  | 93.1%    | 93.2%     | 90.9%  | Balanced performance |
-| Random Forest        | 96.4%    | 96.2%     | 95.5%  | Best overall performance |
+| Random Forest        | 93.4%    | 96.2%     | 95.5%  | Best overall performance |
 
 ---
 
